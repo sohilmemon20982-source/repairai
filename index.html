@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPAIRAI - Smart Mobile Repair Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔧 REPAIR<span>AI</span></h1>
+            <p>Chip-Level Hardware & Software Diagnosis Assistant</p>
+        </header>
+
+        <main class="card">
+            <h2>📱 Mobile Problem Diagnosis</h2>
+            
+            <div class="form-group">
+                <label for="mobileModel">Mobile Brand & Model</label>
+                <input type="text" id="mobileModel" placeholder="e.g., Redmi Note 9 Pro, Samsung A51, iPhone 13">
+            </div>
+
+            <div class="form-group">
+                <label for="problemCategory">Fault Category</label>
+                <select id="problemCategory">
+                    <option value="Dead / No Power">Dead / No Power</option>
+                    <option value="Charging / Battery Issue">Charging / Battery Issue</option>
+                    <option value="Display / Backlight / Touch">Display / Backlight / Touch</option>
+                    <option value="Network / Wi-Fi / Bluetooth">Network / Wi-Fi / Bluetooth</option>
+                    <option value="Audio / Mic / Speaker">Audio / Mic / Speaker</option>
+                    <option value="Water Damage / Shorting">Water Damage / Shorting</option>
+                    <option value="Software / Hang on Logo">Software / Hang on Logo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="problemDesc">Detailed Symptoms</label>
+                <textarea id="problemDesc" rows="4" placeholder="Problem ke baare mein detail likhein (jaise: DC machine reading, water damage, charging logo show ho raha hai par percentage nahi badh rahi...)"></textarea>
+            </div>
+
+            <button id="analyzeBtn">Analyze Problem</button>
+        </main>
+
+        <section class="card result-card">
+            <h2>🤖 AI Diagnosis & Solution</h2>
+            <div id="result-box">
+                <p class="placeholder-text">Upar mobile ki details bharein aur "Analyze Problem" par click karein...</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>REPAIRAI © 2026 | Built for Mobile Technicians</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
